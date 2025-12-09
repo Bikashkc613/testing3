@@ -21,6 +21,7 @@ include('includes/config.php');
             <div class="col-md-12">
                 <div class="navbar-collapse collapse ">
                     <ul id="menu-top" class="nav navbar-nav navbar-right">
+
                         <li><a href="index.php" class="menu-top-active">HOME</a></li>
 
                         <?php if(strlen($_SESSION['login'])>0){ ?>
@@ -30,14 +31,15 @@ include('includes/config.php');
                             <li><a href="change-password.php">Change Password</a></li>
                             <li><a href="logout.php">Logout</a></li>
 
-                            <!-- ✅ NEW LINK ADDED -->
+                            <!-- Available Books link (kept) -->
                             <li><a href="books-available.php">Available Books / Reserve</a></li>
 
                         <?php } elseif(strlen($_SESSION['alogin'])>0){ ?>
+               
                             <li><a href="admin/dashboard.php">Dashboard</a></li>
                             <li><a href="admin/manage-books.php">Manage Books</a></li>
                             <li><a href="admin/manage-issue-books.php">Issued Books</a></li>
-                            <li><a href="admin/manage-authors.php">Authors</a></li>
+                            <!-- Authors link removed as requested -->
                             <li><a href="admin/manage-categories.php">Categories</a></li>
                             <li><a href="admin/logout.php">Logout</a></li>
 
